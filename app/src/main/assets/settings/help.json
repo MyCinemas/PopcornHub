@@ -1,0 +1,7 @@
+{
+  "header": "Help",
+  "items": [
+    { "label": "FAQ", "route": "help_faq" },
+    { "label": "Contact support", "route": "help_contact" }
+  ]
+}

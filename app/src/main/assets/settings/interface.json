@@ -1,0 +1,8 @@
+{
+  "header": "Interface",
+  "options": [
+    { "label": "Theme", "value": "Cinematic", "editable": false },
+    { "label": "Language", "value": "English", "editable": true },
+    { "label": "Text size", "value": "Medium", "editable": true }
+  ]
+}

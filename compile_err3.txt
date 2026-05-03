@@ -1,0 +1,50 @@
+﻿To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+./gradlew : Warning: SDK processing. This version only understands SDK XML 
+versions up to 3 but an SDK XML file of version 4 was encountered. This can 
+happen if you use versions of Android Studio and the command-line tools that 
+were released at different times.
+At line:1 char:63
++ ... droid\Sdk"; ./gradlew :app:compileDebugKotlin --no-daemon 2>&1 | Out- 
+...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: SDK pr...ifferent time 
+   s.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugKotlin
+w: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub/app/ui/screens/discover/DiscoverScreen.kt:81:58 There is more than one label with such a name in this scope
+w: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub/app/ui/screens/home/HomeScreen.kt:48:90 Parameter 'onNavigateToPlayer' is never used
+w: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub/app/ui/screens/home/HomeScreen.kt:72:104 There is more than one label with such a name in this scope
+w: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub/app/ui/screens/home/HomeScreen.kt:211:34 'LibraryBooks: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.LibraryBooks
+w: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub/app/ui/screens/home/HomeScreen.kt:263:34 'Help: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Help
+w: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub/app/ui/screens/home/HomeScreen.kt:314:40 'ExitToApp: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ExitToApp
+w: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub/app/ui/screens/tv/TvHomeScreen.kt:66:104 There is more than one label with such a name in this scope
+w: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub/app/ui/screens/tv/TvHomeScreen.kt:67:55 There is more than one label with such a name in this scope
+w: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub/app/ui/screens/tv/TvHomeScreen.kt:170:9 Variable 'ctx' is never used
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.7/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 34s
+14 actionable tasks: 2 executed, 12 up-to-date

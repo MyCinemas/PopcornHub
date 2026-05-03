@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">PopcornHub</string>
+
+    <string name="language_title">भाषा चुनें</string>
+    <string name="language_subtitle">अपनी पसंदीदा भाषा चुनें</string>
+    <string name="continue_button">जारी रखें</string>
+
+    <string name="lang_en">अंग्रेज़ी</string>
+    <string name="lang_ar">अरबी</string>
+    <string name="lang_fr">फ़्रेंच</string>
+    <string name="lang_de">जर्मन</string>
+    <string name="lang_it">इतालवी</string>
+    <string name="lang_pt">पुर्तगाली</string>
+    <string name="lang_hi">हिंदी</string>
+    <string name="lang_zh">चीनी</string>
+</resources>

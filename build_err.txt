@@ -1,0 +1,145 @@
+﻿To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+./gradlew : Warning: SDK processing. This version only understands SDK XML 
+versions up to 3 but an SDK XML file of version 4 was encountered. This can 
+happen if you use versions of Android Studio and the command-line tools that 
+were released at different times.
+At line:1 char:63
++ ... droid\Sdk"; ./gradlew :app:compileDebugKotlin --no-daemon 2>&1 | Out- 
+...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: SDK pr...ifferent time 
+   s.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugKotlin
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/discover/DiscoverScreen.kt:394:2 Expecting '}'
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/discover/DiscoverScreen.kt:156:13 Unresolved reference: 
+DiscoverHeader
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/discover/DiscoverScreen.kt:164:17 Unresolved reference: 
+FilterDropdown
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/discover/DiscoverScreen.kt:169:61 Unresolved reference: it
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/discover/DiscoverScreen.kt:170:57 Unresolved reference: it
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/discover/DiscoverScreen.kt:173:17 Unresolved reference: 
+FilterDropdown
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/discover/DiscoverScreen.kt:178:62 Unresolved reference: it
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/discover/DiscoverScreen.kt:179:58 Unresolved reference: it
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/discover/DiscoverScreen.kt:182:17 Unresolved reference: 
+FilterDropdown
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/discover/DiscoverScreen.kt:187:61 Unresolved reference: it
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/discover/DiscoverScreen.kt:188:57 Unresolved reference: it
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/discover/DiscoverScreen.kt:251:21 Unresolved reference: 
+StremioGridItem
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/discover/DiscoverScreen.kt:268:1 Modifier 'private' is not 
+applicable to 'local function'
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/discover/DiscoverScreen.kt:301:1 Modifier 'private' is not 
+applicable to 'local function'
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/discover/DiscoverScreen.kt:374:1 Modifier 'private' is not 
+applicable to 'local function'
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:538:2 Expecting '}'
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:87:21 Unresolved reference: 
+PremiumLockedScreen
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:92:21 Unresolved reference: 
+ReferralDashboard
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:114:1 Modifier 'private' is not 
+applicable to 'local function'
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:192:13 Unresolved reference: 
+ReferralStep
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:193:13 Unresolved reference: 
+ReferralStep
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:194:13 Unresolved reference: 
+ReferralStep
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:195:13 Unresolved reference: 
+ReferralStep
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:201:1 Modifier 'private' is not 
+applicable to 'local function'
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:303:13 Unresolved reference: 
+TierExplanation
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:304:13 Unresolved reference: 
+TierExplanation
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:305:13 Unresolved reference: 
+TierExplanation
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:407:21 Unresolved reference: 
+RewardItem
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:444:21 Unresolved reference: 
+RewardItem
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:459:1 Modifier 'private' is not 
+applicable to 'local function'
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:488:1 Modifier 'private' is not 
+applicable to 'local function'
+e: file:///C:/Users/remos/Desktop/PopcornHub/app/src/main/java/com/popcornhub
+/app/ui/screens/referrals/ReferralsScreen.kt:511:1 Modifier 'private' is not 
+applicable to 'local function'
+
+> Task :app:compileDebugKotlin FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.Grad
+leCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.7/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 27s
+14 actionable tasks: 2 executed, 12 up-to-date

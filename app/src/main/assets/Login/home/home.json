@@ -1,0 +1,46 @@
+{
+  "version": "1.0.0",
+  "hero": {
+    "id": "undercover_chase",
+    "type": "movie"
+  },
+  "sections": [
+    {
+      "id": "continue_watching",
+      "title": "Continue Watching",
+      "items": [
+        { "id": "galactic_odyssey", "type": "movie" },
+        { "id": "undercover_chase", "type": "movie" },
+        { "id": "lost_jungle", "type": "movie" },
+        { "id": "comedy_night", "type": "movie" }
+      ]
+    },
+    {
+      "id": "trending_now",
+      "title": "Trending Now",
+      "items": [
+        { "id": "cyber_heist", "type": "movie" },
+        { "id": "fantasy_realm", "type": "movie" },
+        { "id": "romantic_escape", "type": "movie" },
+        { "id": "dark_vengeance", "type": "movie" }
+      ]
+    },
+    {
+      "id": "recommended_for_you",
+      "title": "Recommended for You",
+      "items": [
+        { "id": "desert_warrior", "type": "movie" },
+        { "id": "future_world", "type": "movie" },
+        { "id": "mystery_manor", "type": "movie" },
+        { "id": "animated_adventure", "type": "movie" }
+      ]
+    }
+  ],
+  "bottom_nav": [
+    { "id": "home", "label": "Home" },
+    { "id": "discovery", "label": "Discovery" },
+    { "id": "library", "label": "Library" },
+    { "id": "referral", "label": "Referral" },
+    { "id": "settings", "label": "Settings" }
+  ]
+}

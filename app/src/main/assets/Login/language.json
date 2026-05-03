@@ -1,0 +1,19 @@
+{
+  "screen": "language",
+  "title": "Select Your Language",
+  "subtitle": "Choose your preferred app language",
+  "languages": [
+    { "key": "en", "title": "English", "flag": "flag_en", "selected": true },
+    { "key": "ar", "title": "العربية", "flag": "flag_ar", "selected": false },
+    { "key": "fr", "title": "Français", "flag": "flag_fr", "selected": false },
+    { "key": "de", "title": "Deutsch", "flag": "flag_de", "selected": false },
+    { "key": "it", "title": "Italiano", "flag": "flag_it", "selected": false },
+    { "key": "pt", "title": "Português", "flag": "flag_pt", "selected": false },
+    { "key": "hi", "title": "हिन्दी", "flag": "flag_hi", "selected": false },
+    { "key": "zh", "title": "中文", "flag": "flag_zh", "selected": false }
+  ],
+  "continue_button": {
+    "text": "Continue",
+    "action": "save_language_and_continue"
+  }
+}

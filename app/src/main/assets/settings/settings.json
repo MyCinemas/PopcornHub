@@ -1,0 +1,30 @@
+{
+  "profile": {
+    "avatar": "default_avatar",
+    "label": "Anonymous user",
+    "action": "log_in_out"
+  },
+  "sections": [
+    {
+      "section": "Account",
+      "items": [
+        { "label": "Account info", "icon": "account", "route": "account_info" },
+        { "label": "Membership & usage", "icon": "membership", "route": "membership" }
+      ]
+    },
+    {
+      "section": "Preferences",
+      "items": [
+        { "label": "Interface language", "icon": "interface", "route": "interface_language" },
+        { "label": "Playback settings", "icon": "playback", "route": "playback" },
+        { "label": "Audio", "icon": "audio", "route": "audio" }
+      ]
+    },
+    {
+      "section": "Support",
+      "items": [
+        { "label": "Support/Help", "icon": "help", "route": "help" }
+      ]
+    }
+  ]
+}

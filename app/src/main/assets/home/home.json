@@ -1,0 +1,171 @@
+{
+  "version": "1.0.0",
+  "header": {
+    "logo": "popcornhub_logo",
+    "title": "PopcornHub",
+    "menu": [
+      { "id": "home", "label": "Home", "active": true },
+      { "id": "trending", "label": "Trending", "active": false },
+      { "id": "categories", "label": "Categories", "active": false },
+      { "id": "my_list", "label": "My List", "active": false }
+    ]
+  },
+  "hero": {
+    "id": "featured_movie_001",
+    "title": "Dune: Part Two",
+    "type": "movie",
+    "poster": "https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+    "description": "Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family."
+  },
+  "sections": [
+    {
+      "id": "continue_watching",
+      "title": "Continue Watching",
+      "see_all": "See All",
+      "items": [
+        {
+          "id": "galactic_odyssey",
+          "title": "Interstellar",
+          "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77iP6snC5T6gFBHSl.jpg",
+          "type": "movie",
+          "progress": 0.65
+        },
+        {
+          "id": "undercover_chase",
+          "title": "The Dark Knight",
+          "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911BTUgMe1nW5hi.jpg",
+          "type": "movie",
+          "progress": 0.32
+        },
+        {
+          "id": "lost_jungle",
+          "title": "Inception",
+          "poster": "https://image.tmdb.org/t/p/w500/ljsZTb7jr87FnQg4q6U5ojkKsA7.jpg",
+          "type": "movie",
+          "progress": 0.89
+        },
+        {
+          "id": "comedy_night",
+          "title": "Oppenheimer",
+          "poster": "https://image.tmdb.org/t/p/w500/8Gxv5dW7QW6YRg2YmFvz0gE5l4j.jpg",
+          "type": "movie",
+          "progress": 0.15
+        }
+      ]
+    },
+    {
+      "id": "trending_now",
+      "title": "Trending Now",
+      "see_all": "See All",
+      "items": [
+        {
+          "id": "cyber_heist",
+          "title": "Avatar: The Way of Water",
+          "poster": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+          "type": "movie"
+        },
+        {
+          "id": "fantasy_realm",
+          "title": "Spider-Man: Across the Spider-Verse",
+          "poster": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+          "type": "movie"
+        },
+        {
+          "id": "romantic_escape",
+          "title": "Barbie",
+          "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6QhQ1BQ3RwV4L7f9.jpg",
+          "type": "movie"
+        },
+        {
+          "id": "dark_vengeance",
+          "title": "John Wick: Chapter 4",
+          "poster": "https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg",
+          "type": "movie"
+        },
+        {
+          "id": "space_adventure",
+          "title": "Guardians of the Galaxy Vol. 3",
+          "poster": "https://image.tmdb.org/t/p/w500/r2J0Z9omCvYpLPZaO8M9r2I0Xt.jpg",
+          "type": "movie"
+        }
+      ]
+    },
+    {
+      "id": "new_releases",
+      "title": "New Releases",
+      "see_all": "See All",
+      "items": [
+        {
+          "id": "desert_warrior",
+          "title": "Killers of the Flower Moon",
+          "poster": "https://image.tmdb.org/t/p/w500/dB6Krk806zeqd0YNp2ngQ9zXteH.jpg",
+          "type": "movie"
+        },
+        {
+          "id": "future_world",
+          "title": "Poor Things",
+          "poster": "https://image.tmdb.org/t/p/w500/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg",
+          "type": "movie"
+        },
+        {
+          "id": "mystery_manor",
+          "title": "The Holdovers",
+          "poster": "https://image.tmdb.org/t/p/w500/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+          "type": "movie"
+        },
+        {
+          "id": "animated_adventure",
+          "title": "Elemental",
+          "poster": "https://image.tmdb.org/t/p/w500/4n1h3E8fjKwZk2bMGRsW5yXhP0X.jpg",
+          "type": "movie"
+        }
+      ]
+    },
+    {
+      "id": "recommended_for_you",
+      "title": "Recommended for You",
+      "see_all": "See All",
+      "items": [
+        {
+          "id": "action_thriller",
+          "title": "Mission: Impossible - Dead Reckoning",
+          "poster": "https://image.tmdb.org/t/p/w500/NNxYkU70p9BfRmRW4ynkmE1T27d.jpg",
+          "type": "movie"
+        },
+        {
+          "id": "sci_fic_epic",
+          "title": "The Creator",
+          "poster": "https://image.tmdb.org/t/p/w500/8rRf2MjJdQfYv0u3w3qXq8F3F.jpg",
+          "type": "movie"
+        },
+        {
+          "id": "comedy_show",
+          "title": "Anyone But You",
+          "poster": "https://image.tmdb.org/t/p/w500/8rRf2MjJdQfYv0u3w3qXq8F3F.jpg",
+          "type": "movie"
+        },
+        {
+          "id": "drama_series",
+          "title": "The Bear",
+          "poster": "https://image.tmdb.org/t/p/w500/sHFlbKS3WLqMnp9t2ghADIJFnuQ.jpg",
+          "type": "movie"
+        }
+      ]
+    }
+  ],
+  "bottom_nav": [
+    { "id": "home", "label": "Home", "icon": "ic_home" },
+    { "id": "discovery", "label": "Discovery", "icon": "ic_discovery" },
+    { "id": "library", "label": "Library", "icon": "ic_library" },
+    { "id": "referral", "label": "Referral", "icon": "ic_referral" },
+    { "id": "settings", "label": "Settings", "icon": "ic_settings" }
+  ],
+  "vertical_menu": [
+    { "id": "home", "icon": "ic_home" },
+    { "id": "discovery", "icon": "ic_discovery" },
+    { "id": "library", "icon": "ic_library" },
+    { "id": "referral", "icon": "ic_referral" },
+    { "id": "settings", "icon": "ic_settings" }
+  ]
+}

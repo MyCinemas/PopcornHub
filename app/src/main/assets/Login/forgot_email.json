@@ -1,0 +1,28 @@
+{
+  "logo": "popcornhub_logo.png",
+  "title": "Recover Your Account",
+
+  "fields": [
+    {
+      "id": "phone",
+      "label": "Phone Number",
+      "type": "phone",
+      "icon": "ic_phone.png",
+      "required": true
+    }
+  ],
+
+  "buttons": {
+    "send_recovery": {
+      "text": "SEND RECOVERY INFO",
+      "active_color": "#FF7A1A",
+      "inactive_color": "#444444"
+    },
+    "back_to_login": {
+      "text": "Back to Login",
+      "color": "#FF7A1A"
+    }
+  },
+
+  "version": "v1.0.0"
+}

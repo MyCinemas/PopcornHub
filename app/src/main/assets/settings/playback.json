@@ -1,0 +1,10 @@
+{
+  "header": "Playback",
+  "toggles": [
+    { "label": "Autoplay next episode", "value": true },
+    { "label": "Autoplay trailers", "value": false }
+  ],
+  "options": [
+    { "label": "Streaming quality", "value": "Auto", "editable": true }
+  ]
+}

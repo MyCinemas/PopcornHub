@@ -1,0 +1,72 @@
+{
+  "header": {
+    "title": "Refer a Friend",
+    "subtitle": "Share & Earn Rewards!",
+    "description": "Invite your friends and earn rewards for each referral! Premium members only."
+  },
+
+  "tiers": [
+    {
+      "id": "tier1",
+      "title": "Tier 1",
+      "description": "0-250 Referrals • £5 per referral",
+      "target": 250,
+      "reward": 5.0,
+      "colorAchieved": "#FF7A00",
+      "colorInProgress": "#FF7A00",
+      "colorLocked": "#7A7A7A"
+    },
+    {
+      "id": "tier2",
+      "title": "Tier 2",
+      "description": "251-1000 Referrals • £7.50 per referral",
+      "target": 1000,
+      "reward": 7.5,
+      "colorAchieved": "#FF7A00",
+      "colorInProgress": "#FF7A00",
+      "colorLocked": "#7A7A7A"
+    },
+    {
+      "id": "tier3",
+      "title": "Tier 3",
+      "description": "1001-2500 Referrals • £10 per referral",
+      "target": 2500,
+      "reward": 10.0,
+      "colorAchieved": "#FF7A00",
+      "colorInProgress": "#FF7A00",
+      "colorLocked": "#7A7A7A"
+    }
+  ],
+
+  "buttons": {
+    "learnMore": "Learn About Rewards",
+    "copyLink": "Copy Link",
+    "upgradeNow": "Upgrade to Premium"
+  },
+
+  "sections": {
+    "rewardsPending": {
+      "title": "Rewards Pending (24h)",
+      "subtitle": "Rewards become available after 24 hours"
+    },
+    "payoutAvailable": {
+      "title": "Payout Available",
+      "subtitle": "Ready for withdrawal"
+    },
+    "referralsJoined": {
+      "title": "Total Referrals"
+    },
+    "referralLink": {
+      "title": "Your Referral Link",
+      "lockedMessage": "Upgrade to Premium to Start Earning"
+    }
+  },
+
+  "theme": {
+    "background": "#000000",
+    "accent": "#FF7A00",
+    "inactive": "#7A7A7A",
+    "textPrimary": "#FFFFFF",
+    "textSecondary": "#CCCCCC"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "header": {
+    "title": "Search",
+    "subtitle": "Find movies, series and more",
+    "placeholder": "Search titles..."
+  },
+  "sections": {
+    "trending": {
+      "title": "Trending Searches",
+      "chips": [
+        "Action Movies",
+        "Sci-Fi",
+        "Romantic",
+        "Anime"
+      ]
+    },
+    "genres": {
+      "title": "Popular Genres",
+      "chips": [
+        "Thriller",
+        "Comedy",
+        "Adventure",
+        "Horror"
+      ]
+    },
+    "results": {
+      "title": "Search Results",
+      "emptyMessage": "No results found. Try another title."
+    }
+  },
+  "theme": {
+    "background": "#000000",
+    "accent": "#FF7A00",
+    "inactive": "#7A7A7A",
+    "textPrimary": "#FFFFFF",
+    "textSecondary": "#CCCCCC"
+  }
+}

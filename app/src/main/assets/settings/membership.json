@@ -1,0 +1,8 @@
+{
+  "header": "Membership & usage",
+  "fields": [
+    { "label": "Plan", "value": "Free", "editable": false },
+    { "label": "Usage", "value": "0 hours watched", "editable": false },
+    { "label": "Upgrade", "action": "upgrade_membership" }
+  ]
+}

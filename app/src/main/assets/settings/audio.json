@@ -1,0 +1,7 @@
+{
+  "header": "Audio",
+  "options": [
+    { "label": "Audio language", "value": "English", "editable": true },
+    { "label": "Volume mode", "value": "Normal", "editable": true }
+  ]
+}

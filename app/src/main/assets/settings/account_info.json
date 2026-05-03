@@ -1,0 +1,8 @@
+{
+  "header": "Account info",
+  "fields": [
+    { "label": "Email", "value": "Not set", "editable": true },
+    { "label": "Phone number", "value": "Not set", "editable": true },
+    { "label": "Country", "value": "Not set", "editable": true }
+  ]
+}

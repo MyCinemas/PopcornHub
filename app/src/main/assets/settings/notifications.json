@@ -1,0 +1,8 @@
+{
+  "header": "Notifications",
+  "toggles": [
+    { "label": "New releases", "value": true },
+    { "label": "Recommendations", "value": true },
+    { "label": "App updates", "value": false }
+  ]
+}

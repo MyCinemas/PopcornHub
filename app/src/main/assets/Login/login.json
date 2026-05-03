@@ -1,0 +1,58 @@
+{
+  "logo": "popcornhub_logo.png",
+
+  "title": "Login to your account",
+
+  "fields": [
+    {
+      "id": "email",
+      "label": "Email",
+      "type": "text",
+      "icon": "ic_email.png"
+    },
+    {
+      "id": "password",
+      "label": "Password",
+      "type": "password",
+      "icon": "ic_lock.png",
+      "toggle_icon": "ic_eye.png"
+    }
+  ],
+
+  "buttons": {
+    "login": {
+      "text": "LOGIN",
+      "active_color": "#FF7A1A",
+      "inactive_color": "#444444"
+    },
+    "create_account": {
+      "text": "CREATE ACCOUNT",
+      "border_color": "#FF7A1A"
+    }
+  },
+
+  "forgot": {
+    "password": {
+      "text": "Forgot Password?",
+      "icon": "ic_question.png"
+    },
+    "email": {
+      "text": "Forgot Email?",
+      "icon": "ic_email_question.png"
+    }
+  },
+
+  "social": {
+    "title": "Or Login with",
+    "google": {
+      "text": "Login with Google",
+      "icon": "ic_google.png"
+    },
+    "facebook": {
+      "text": "Login with Facebook",
+      "icon": "ic_facebook.png"
+    }
+  },
+
+  "version": "v1.0.0"
+}

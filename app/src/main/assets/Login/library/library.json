@@ -1,0 +1,46 @@
+{
+  "version": "1.0.0",
+  "sections": [
+    {
+      "id": "continue_watching",
+      "title": "Continue Watching",
+      "items": [
+        { "id": "galactic_wars", "progress": 0.65 },
+        { "id": "undercover_mission", "progress": 0.40 },
+        { "id": "lost_jungle", "progress": 0.85 },
+        { "id": "spy_pursuit", "progress": 0.25 }
+      ]
+    },
+    {
+      "id": "my_list",
+      "title": "My List",
+      "items": [
+        { "id": "mystic_island" },
+        { "id": "racing_fever" },
+        { "id": "desert_warrior" },
+        { "id": "icebound" }
+      ]
+    },
+    {
+      "id": "downloads",
+      "title": "Downloads",
+      "items": [
+        { "id": "time_chase", "downloaded": true },
+        { "id": "dark_horizon", "downloaded": true },
+        { "id": "comedy_night", "downloaded": true }
+      ]
+    }
+  ],
+  "tabs": [
+    { "id": "my_list", "label": "My List" },
+    { "id": "continue_watching", "label": "Continue Watching" },
+    { "id": "downloads", "label": "Downloads" }
+  ],
+  "bottom_nav": [
+    { "id": "home", "label": "Home" },
+    { "id": "discovery", "label": "Discovery" },
+    { "id": "library", "label": "Library" },
+    { "id": "referral", "label": "Referral" },
+    { "id": "settings", "label": "Settings" }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "version": "1.0.0",
+  "header": {
+    "logo": "popcornhub_logo",
+    "title": "Library",
+    "menu": [
+      { "id": "home", "label": "Home", "active": false },
+      { "id": "trending", "label": "Trending", "active": false },
+      { "id": "categories", "label": "Categories", "active": false },
+      { "id": "my_list", "label": "My List", "active": true }
+    ]
+  },
+  "tabs": [
+    { "id": "my_list", "label": "My List", "active": true },
+    { "id": "continue_watching", "label": "Continue Watching", "active": false },
+    { "id": "downloads", "label": "Downloads", "active": false }
+  ],
+  "sections": [
+    {
+      "id": "my_list",
+      "title": "My List",
+      "items": [
+        {
+          "id": "saved_001",
+          "title": "Quantum Paradox",
+          "poster": "https://example.com/posters/quantum_paradox.jpg",
+          "type": "movie",
+          "rating": 8.7,
+          "year": 2024,
+          "added_date": "2024-01-15"
+        },
+        {
+          "id": "saved_002",
+          "title": "Neon Nights",
+          "poster": "https://example.com/posters/neon_nights.jpg",
+          "type": "movie",
+          "rating": 7.9,
+          "year": 2024,
+          "added_date": "2024-01-10"
+        },
+        {
+          "id": "saved_003",
+          "title": "Shadow Protocol",
+          "poster": "https://example.com/posters/shadow_protocol.jpg",
+          "type": "movie",
+          "rating": 8.2,
+          "year": 2023,
+          "added_date": "2024-01-05"
+        },
+        {
+          "id": "saved_004",
+          "title": "Crystal Dreams",
+          "poster": "https://example.com/posters/crystal_dreams.jpg",
+          "type": "movie",
+          "rating": 7.5,
+          "year": 2024,
+          "added_date": "2024-01-01"
+        }
+      ]
+    },
+    {
+      "id": "continue_watching",
+      "title": "Continue Watching",
+      "items": [
+        {
+          "id": "continue_001",
+          "title": "Galactic Odyssey",
+          "poster": "https://example.com/posters/galactic_odyssey.jpg",
+          "type": "movie",
+          "progress": 0.65,
+          "last_watched": "2024-01-20",
+          "time_remaining": "45 min"
+        },
+        {
+          "id": "continue_002",
+          "title": "Undercover Chase",
+          "poster": "https://example.com/posters/undercover_chase.jpg",
+          "type": "movie",
+          "progress": 0.32,
+          "last_watched": "2024-01-19",
+          "time_remaining": "1h 15min"
+        },
+        {
+          "id": "continue_003",
+          "title": "Lost Jungle",
+          "poster": "https://example.com/posters/lost_jungle.jpg",
+          "type": "movie",
+          "progress": 0.89,
+          "last_watched": "2024-01-18",
+          "time_remaining": "12 min"
+        },
+        {
+          "id": "continue_004",
+          "title": "Comedy Night",
+          "poster": "https://example.com/posters/comedy_night.jpg",
+          "type": "movie",
+          "progress": 0.15,
+          "last_watched": "2024-01-17",
+          "time_remaining": "1h 45min"
+        }
+      ]
+    },
+    {
+      "id": "downloads",
+      "title": "Downloads",
+      "items": [
+        {
+          "id": "download_001",
+          "title": "Masterpiece Cinema",
+          "poster": "https://example.com/posters/masterpiece_cinema.jpg",
+          "type": "movie",
+          "download_progress": 1.0,
+          "file_size": "2.4 GB",
+          "download_date": "2024-01-15"
+        },
+        {
+          "id": "download_002",
+          "title": "Epic Journey",
+          "poster": "https://example.com/posters/epic_journey.jpg",
+          "type": "movie",
+          "download_progress": 1.0,
+          "file_size": "1.8 GB",
+          "download_date": "2024-01-14"
+        },
+        {
+          "id": "download_003",
+          "title": "Dark Waters",
+          "poster": "https://example.com/posters/dark_waters.jpg",
+          "type": "movie",
+          "download_progress": 0.75,
+          "file_size": "2.1 GB",
+          "download_date": "2024-01-13"
+        },
+        {
+          "id": "download_004",
+          "title": "Light Years",
+          "poster": "https://example.com/posters/light_years.jpg",
+          "type": "movie",
+          "download_progress": 0.45,
+          "file_size": "1.9 GB",
+          "download_date": "2024-01-12"
+        }
+      ]
+    }
+  ],
+  "bottom_nav": [
+    { "id": "home", "label": "Home", "icon": "ic_home" },
+    { "id": "discovery", "label": "Discovery", "icon": "ic_discovery" },
+    { "id": "library", "label": "Library", "icon": "ic_library" },
+    { "id": "referral", "label": "Referral", "icon": "ic_referral" },
+    { "id": "settings", "label": "Settings", "icon": "ic_settings" }
+  ],
+  "vertical_menu": [
+    { "id": "home", "icon": "ic_home" },
+    { "id": "discovery", "icon": "ic_discovery" },
+    { "id": "library", "icon": "ic_library" },
+    { "id": "referral", "icon": "ic_referral" },
+    { "id": "settings", "icon": "ic_settings" }
+  ]
+}

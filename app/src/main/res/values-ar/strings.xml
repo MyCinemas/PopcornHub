@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">بوبكورنهب</string>
+
+    <string name="language_title">اختر اللغة</string>
+    <string name="language_subtitle">حدد لغتك المفضلة</string>
+    <string name="continue_button">متابعة</string>
+
+    <string name="lang_en">الإنجليزية</string>
+    <string name="lang_ar">العربية</string>
+    <string name="lang_fr">الفرنسية</string>
+    <string name="lang_de">الألمانية</string>
+    <string name="lang_it">الإيطالية</string>
+    <string name="lang_pt">البرتغالية</string>
+    <string name="lang_hi">الهندية</string>
+    <string name="lang_zh">الصينية</string>
+</resources>
